@@ -21,7 +21,7 @@
                 "open_issues": 113,
                 "owner": "dotnet",
                 "repo": "eShop",
-                "stars": 11040,
+                "stars": 11043,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:44:53.325Z"
@@ -42,7 +42,7 @@
                 "open_issues": 72,
                 "owner": "Azure-Samples",
                 "repo": "azure-search-openai-demo-csharp",
-                "stars": 846,
+                "stars": 845,
                 "topics": [
                   "ai-azd-templates",
                   "azd-templates",
@@ -71,7 +71,7 @@
                 "open_issues": 21,
                 "owner": "dotnet",
                 "repo": "eShopSupport",
-                "stars": 666,
+                "stars": 667,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:44:53.325Z"
@@ -447,7 +447,7 @@
                 "open_issues": 100,
                 "owner": "openai",
                 "repo": "openai-dotnet",
-                "stars": 2728,
+                "stars": 2729,
                 "topics": [
                   "csharp",
                   "dotnet",
@@ -476,10 +476,10 @@
                 "language": "C#",
                 "license": "MIT",
                 "last_commit": "2026-11-27T15:29:29Z",
-                "open_issues": 442,
+                "open_issues": 441,
                 "owner": "microsoft",
                 "repo": "semantic-kernel",
-                "stars": 28812,
+                "stars": 28816,
                 "topics": [
                   "ai",
                   "artificial-intelligence",
@@ -589,8 +589,8 @@
                 "id": 665462497,
                 "language": "C#",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T12:34:09Z",
-                "open_issues": 5,
+                "last_commit": "2026-11-29T10:05:26Z",
+                "open_issues": 4,
                 "owner": "qdrant",
                 "repo": "qdrant-dotnet",
                 "stars": 232,
@@ -682,7 +682,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T17:24:37.727Z",
+    "last_updated": "2026-11-29T17:28:25.881Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of resources available to .NET developers working with AI.",
